@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="How Easy Sticky Tasks handles Google account information, tasks, widgets, subscriptions, and data deletion.">
+  <title>Privacy Policy — Easy Sticky Tasks</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font-family: system-ui, sans-serif; max-width: 46rem; margin: 2rem auto; padding: 0 1.25rem 3rem; line-height: 1.65; color: #1a2130; background: #f7f9fe; overflow-wrap: anywhere; }
+    h1 { font-size: clamp(1.7rem, 5vw, 2.2rem); line-height: 1.2; }
+    h2 { font-size: 1.2rem; line-height: 1.4; margin-top: 2rem; }
+    h3 { font-size: 1rem; margin-bottom: .35rem; }
+    a { color: #285d98; text-underline-offset: .15em; }
+    a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+    li { margin-bottom: .65rem; }
+    .meta { color: #526070; font-size: .95rem; }
+    .summary { padding: 1rem 1.25rem; border-radius: 1rem; background: #e5edfa; }
+    .summary p { margin: 0; }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e2e8f0; background: #141a23; }
+      .meta { color: #aab6c5; }
+      a { color: #a8c7fa; }
+      .summary { background: #1b2837; }
+    }
+    @media print {
+      body { color: #000; background: #fff; max-width: none; margin: 0; padding: 0; font-size: 10pt; }
+      a, .meta { color: #000; }
+      .summary { background: transparent; padding: 0; }
+      h2, h3 { break-after: avoid; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Privacy Policy — Easy Sticky Tasks</h1>
+    <p class="meta"><strong>App:</strong> Easy Sticky Tasks<br>
+      <strong>Developer:</strong> fmactech (NIKOLAI ALEKSIUTENKO PR NOVI SAD)<br>
+      <strong>Android package:</strong> <code>com.easystickytasks.android</code><br>
+      <strong>Last updated:</strong> <time datetime="2026-12-29">December 29, 2026</time><br>
+      <strong>Contact:</strong> <a href="mailto:gozamota@gmail.com">gozamota@gmail.com</a></p>
+  </header>
+
+  <div class="summary"><p>Easy Sticky Tasks displays your Google Tasks as home screen sticky notes. Your task data is stored on your device and synchronized directly with Google. We do not operate a server that receives your task content. The app has no advertising or third-party analytics SDKs.</p></div>
+
+  <h2>1. What this policy covers</h2>
+  <p>This policy explains how Easy Sticky Tasks and its Android widgets access, use, store, and share information. It also covers information you voluntarily send us for support. Google services and the website hosting this policy have their own privacy policies, linked below.</p>
+
+  <h2>2. Information the app handles</h2>
+  <ul>
+    <li><strong>Google account information.</strong> When you sign in, the app receives your email address and, when available, your display name and profile picture URL. These identify the connected account and display your account button. The picture is downloaded from the supplied HTTPS address and cached in memory. The app does not receive your Google password.</li>
+    <li><strong>Google Tasks data.</strong> With your permission, the app accesses task lists and tasks, including list names, task titles, descriptions, due dates, completion status, identifiers, task links, and synchronization metadata such as modification times and versions. Local copies support widgets, search, editing, and use without a network connection. Synchronization can include all lists and completed tasks available through the Google Tasks API; choosing a widget filter changes what is displayed, not the scope of Google access or the entire local cache.</li>
+    <li><strong>Your edits and preferences.</strong> The app stores local task edits, pending changes, widget configurations, filters, colors, generated patterns, language, haptic preferences, and synchronization state on your device.</li>
+    <li><strong>Authorization information.</strong> Google sign-in and authorization are handled through Google's Android services. The app uses access tokens in memory to make authorized requests. It does not write Google access, ID, or refresh tokens to its own persistent storage.</li>
+    <li><strong>Purchase information.</strong> Google Play Billing provides purchase and subscription records, including product identifiers, purchase tokens, purchase state, signatures, and any order information included in those records. The app uses and caches these records to verify, acknowledge, restore, and manage Premium access. Google processes payments; the app does not receive your full payment card number or security code.</li>
+    <li><strong>Local diagnostics.</strong> Limited operational information, such as synchronization status, widget identifiers, transition times, and error categories, is stored locally to support app operation and troubleshooting. There is no automatic upload of these local diagnostics to a developer server.</li>
+    <li><strong>Support correspondence.</strong> If you contact us, we receive your email address, your message, and any attachments or diagnostic information you choose to provide. Please avoid sending passwords, access tokens, or unnecessary sensitive task content.</li>
+  </ul>
+
+  <h2>3. Why the app uses this information</h2>
+  <p>The app uses this information to connect your Google account, display and search your tasks, provide widgets, save your choices, synchronize task changes with Google Tasks, enable purchased features, and respond to support requests.</p>
+  <p>Synchronization runs when you request it, including after connecting Google Tasks. With Premium and a connected Google Tasks account, it can also run in the background periodically and in response to supported actions, including task changes and returning from Google Tasks. Background synchronization uses the same account and task data as manual synchronization.</p>
+  <p>The Google Tasks authorization scope is <code>https://www.googleapis.com/auth/tasks</code>. It grants read and write access so the app can synchronize tasks and changes such as task text and completion. You can withdraw access as described in section 6.</p>
+  <p>Google API data is used for these visible app features, subject to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a> and its applicable Limited Use requirements. We do not sell task data, use it for advertising, or use it to train generalized AI models.</p>
+
+  <h2>4. Where information goes</h2>
+  <ul>
+    <li><strong>Google.</strong> Account authorization, task synchronization, profile image loading, and billing communicate with Google services. Requests necessarily disclose network information, such as your IP address, to the receiving service. Google handles information under its <a href="https://policies.google.com/privacy">Privacy Policy</a>. Google may also make purchase/order information and app-quality reports available to the developer through Google Play Console; this is separate from the app's local task database.</li>
+    <li><strong>Your home screen launcher.</strong> When you place a widget, Android provides its displayed content to your chosen launcher so it can render the widget. Task text may be visible to anyone who can see that home screen. Choose the tasks and lists you display accordingly.</li>
+    <li><strong>Google Tasks or your browser.</strong> Opening a task passes its task link to the app or browser that handles it. Creating a task opens Google Tasks through Android's share mechanism with empty text; information you then enter is handled by Google Tasks. These actions do not send your full local task database.</li>
+    <li><strong>Support and legal requirements.</strong> Messages you send us are handled through our email provider. We use them to respond to you and may disclose information we hold if required by applicable law. We cannot provide task content that remains only on your device or in your Google account and has not been supplied to us.</li>
+  </ul>
+  <p>The app checks whether Google Tasks is installed and enabled to choose the appropriate opening or installation dialog. This targeted check is performed locally; it does not upload an inventory of your installed apps.</p>
+
+  <h2>5. Storage and security</h2>
+  <p>Task caches, pending changes, preferences, and cached purchase information are stored in the app's private Android storage. Network requests made by the app to Google Tasks and profile image services use HTTPS. Android backup is disabled in the app configuration. Google and Android services manage their own credentials and records separately.</p>
+  <p>No storage or transmission method guarantees absolute security. Your device security and who can view your widgets also affect the privacy of displayed tasks.</p>
+
+  <h2 id="deletion">6. Retention, disconnection, and deletion</h2>
+  <p>Local information is retained while it is needed for the app's operation, including offline access, saved settings, and unsynchronized edits. There is no automatic time-based deletion of the local task cache.</p>
+  <ul>
+    <li><strong>Disconnect Google Tasks:</strong> use the app's Settings to disconnect the source. This stops further task synchronization while disconnected. It does not delete the local cache or revoke Google's authorization grant by itself.</li>
+    <li><strong>Sign out:</strong> the app removes the active account connection and hides that account's tasks. Cached tasks and pending edits remain on the device so they can be available when you reconnect the same account. Signing out is not full data deletion.</li>
+    <li><strong>Revoke access:</strong> use the app's “Revoke access and sign out” action, or remove Easy Sticky Tasks from your <a href="https://myaccount.google.com/connections">Google Account connections</a>. Revocation prevents further authorized access until you grant permission again. It does not erase the existing local database.</li>
+    <li><strong>Delete all local app data:</strong> in Android Settings, open Apps → Easy Sticky Tasks → Storage → Clear storage / Clear data, or uninstall the app without retaining its data. Menu names vary by device. This removes local cached tasks, pending edits, preferences, and cached purchase records. Unsynchronized edits will be lost.</li>
+    <li><strong>Delete tasks held by Google:</strong> manage or delete them in Google Tasks. Clearing this app's data, removing a widget, signing out, or uninstalling the app does not delete your Google account or the tasks stored there.</li>
+    <li><strong>Manage a subscription:</strong> use <a href="https://play.google.com/store/account/subscriptions">Google Play subscriptions</a>. Uninstalling the app or clearing its data does not cancel your subscription. Google retains payment and transaction records according to its own policies and legal obligations.</li>
+  </ul>
+  <p>Signing in connects an existing Google account; it does not create a separate account on a developer-operated server. We have no developer-side copy of your task database to delete remotely.</p>
+  <p>Support correspondence and any transaction information we hold are retained only as long as reasonably necessary to handle the request, resolve related issues, or meet legal recordkeeping requirements. To request deletion of support correspondence or other personal information held by us, email <a href="mailto:gozamota@gmail.com">gozamota@gmail.com</a>. If information must be retained for a legal reason, we will explain that reason in our response.</p>
+
+  <h2>7. Your choices and privacy rights</h2>
+  <p>You can use the demo without connecting Google, choose whether to authorize Google Tasks, manage what appears in widgets, disconnect access, and delete local data as described above.</p>
+  <p>Where applicable, data is processed to provide the features you request, based on your authorization for Google access, and for our legitimate interests in responding to support and maintaining the service. Legal obligations may require retention of transaction or support records. Depending on your location, you may have rights to access, correct, delete, restrict, or object to processing of personal information, obtain a portable copy, and complain to a data protection authority. Contact us to exercise rights concerning information we hold; requests concerning Google's own records should be directed to Google.</p>
+
+  <h2>8. This policy website</h2>
+  <p>This page contains no analytics scripts, advertising, tracking pixels, or external fonts. When hosted on GitHub Pages, the hosting provider may process visitor information such as IP addresses and request logs under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>. Visiting this page does not grant access to your tasks or Google account.</p>
+
+  <h2>9. Changes and contact</h2>
+  <p>We will update this policy when the app's data practices change and revise the date above. If new uses require your permission, we will provide the appropriate notice and request it before those uses begin.</p>
+  <p>For privacy questions or requests, contact fmactech (NIKOLAI ALEKSIUTENKO PR NOVI SAD) at <a href="mailto:gozamota@gmail.com">gozamota@gmail.com</a>.</p>
+</main>
+</body>
+</html>
