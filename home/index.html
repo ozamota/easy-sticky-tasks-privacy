@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Easy Sticky Tasks brings Google Tasks to your Android home screen as colorful sticky notes. Filter your tasks, add patterns, and keep what matters in sight.">
+  <meta name="theme-color" content="#f6f7fc">
+  <meta property="og:title" content="Easy Sticky Tasks — Keep what matters in sight">
+  <meta property="og:description" content="Your Google Tasks, as colorful home screen sticky notes. Your tasks. Your rules. Your style.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ozamota.github.io/easy-sticky-tasks-privacy/home/">
+  <meta property="og:image" content="https://ozamota.github.io/easy-sticky-tasks-privacy/home/assets/app-icon.png">
+  <link rel="canonical" href="https://ozamota.github.io/easy-sticky-tasks-privacy/home/">
+  <link rel="icon" type="image/png" href="assets/app-icon.png">
+  <title>Easy Sticky Tasks — Google Tasks on your home screen</title>
+  <style>
+    :root{color-scheme:light;--ink:#202f43;--muted:#4e5e70;--blue:#285b8c;--paper:#f6f7fc;--line:#d5dde9;--yellow:#ffe497;--mint:#cce9dd;--rose:#f0d7e3;--sky:#dce9fc}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:1.5rem}
+    body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:var(--blue);text-underline-offset:.2em}
+    a:focus-visible{outline:3px solid var(--blue);outline-offset:5px;border-radius:4px}
+    img{display:block;max-width:100%;height:auto}
+    h1,h2,h3,p{margin:0}
+    h1,h2,h3{line-height:1.1;letter-spacing:-.035em;text-wrap:balance}
+    h1{font-size:clamp(2.75rem,5.7vw,5.1rem);max-width:11ch}
+    h2{font-size:clamp(2rem,3.8vw,3rem)}
+    h3{font-size:1.4rem;line-height:1.25}
+    p{max-width:68ch}
+    .wrap{width:min(1120px,calc(100% - 48px));margin-inline:auto}
+    .skip{position:absolute;top:-100px;left:1rem;background:white;padding:.75rem;z-index:10}
+    .skip:focus{top:1rem}
+    header{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding-block:1.3rem}
+    .brand{display:flex;gap:.7rem;align-items:center;color:var(--ink);text-decoration:none;font-weight:750;line-height:1.25;font-size:1.1rem}
+    .brand img{width:48px;height:48px;flex-shrink:0}
+    nav{display:flex;align-items:center;gap:1.4rem;flex-wrap:wrap;font-size:.95rem;font-weight:600}
+    nav a{padding:.35rem 0;text-decoration:none}
+    nav a:hover{text-decoration:underline}
+    .hero{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:4rem;padding-block:3rem 4.5rem}
+    .eyebrow{font-size:.85rem;font-weight:750;letter-spacing:.13em;text-transform:uppercase;margin-bottom:1.1rem;color:var(--blue)}
+    .lead{font-size:1.2rem;line-height:1.65;color:var(--muted);margin-top:1.6rem;max-width:38ch}
+    .actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+    .button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.75rem 1.4rem;border-radius:999px;background:var(--blue);color:white;text-decoration:none;font-weight:650}
+    .button:hover{background:#1d466e}
+    .button.secondary{color:var(--blue);background:var(--sky)}
+    .button.secondary:hover{background:#c9dcf7}
+    .hero .note{font-size:.9rem;color:var(--muted);margin-top:1rem;max-width:42ch}
+    .poster{margin:0;width:100%;max-width:360px;justify-self:center;transform:rotate(2deg)}
+    .poster img{border-radius:1.8rem;box-shadow:0 20px 50px #202f4318}
+    .motto{padding:1.4rem 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:clamp(1.05rem,2.4vw,1.5rem);font-weight:650;letter-spacing:-.02em;text-align:center}
+    section{padding-block:4.5rem}
+    .intro{color:var(--muted);margin-top:1rem;font-size:1.1rem}
+    .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:2rem}
+    .card{padding:1.8rem;border-radius:2rem;position:relative;overflow:hidden}
+    .card p{margin-top:1rem}
+    .card.yellow{background:var(--yellow)}
+    .card.mint{background:var(--mint)}
+    .card.rose{background:var(--rose)}
+    .card .shape{width:48px;height:48px;border-radius:16px;background:#202f4314;margin-bottom:1.6rem;display:grid;place-items:center;font-size:1.5rem;font-weight:650}
+    .card:nth-child(2) .shape{border-radius:50%}
+    .card:nth-child(3) .shape{border-radius:50% 50% 12px 12px}
+    .features{display:grid;grid-template-columns:1fr 1fr;gap:2rem 3rem;margin-top:2rem}
+    .feature{border-top:1px solid var(--line);padding-top:1.2rem}
+    .feature p{margin-top:.65rem;color:var(--muted)}
+    .plans{padding:2.5rem;background:var(--sky);border-radius:2.5rem}
+    .plans-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;margin-top:2rem}
+    ul{padding-left:1.2rem;margin:.9rem 0 0}
+    li{padding-left:.2rem;margin:.55rem 0}
+    .fine{font-size:.9rem;color:var(--muted);margin-top:1.5rem}
+    .connection{display:grid;grid-template-columns:.8fr 1.2fr;gap:3rem}
+    .connection .copy p+p{margin-top:1rem}
+    .privacy-link{display:inline-block;margin-top:1.4rem;font-weight:700}
+    .contact{border-top:1px solid var(--line);padding-block:2rem;display:flex;align-items:start;justify-content:space-between;gap:2rem;flex-wrap:wrap}
+    .contact p{margin-top:.5rem;color:var(--muted)}
+    footer{padding-bottom:2rem;font-size:.9rem;color:var(--muted)}
+    footer p+p{margin-top:.5rem}
+    @media(max-width:760px){
+      .hero{gap:2rem;grid-template-columns:1fr 1fr;padding-block:2rem 3rem}
+      h1{font-size:clamp(2.4rem,6.6vw,4rem)}
+      .lead{font-size:1.05rem}
+      .cards{grid-template-columns:1fr}
+      .card{padding:1.5rem}
+      .card .shape{margin-bottom:1rem}
+      .connection{grid-template-columns:1fr;gap:1.5rem}
+      nav{gap:1rem}
+      .plans{padding:1.8rem}
+      .plans-grid{gap:1.5rem}
+      section{padding-block:3rem}
+    }
+    @media(max-width:540px){
+      .wrap{width:calc(100% - 32px)}
+      header{align-items:flex-start;flex-direction:column;gap:.75rem}
+      nav{width:100%;justify-content:space-between;gap:.7rem}
+      .hero{grid-template-columns:1fr;gap:2.5rem}
+      h1{font-size:3.1rem;max-width:12ch}
+      .lead{max-width:none}
+      .poster{max-width:300px;transform:none}
+      .features,.plans-grid{grid-template-columns:1fr}
+      .plans-grid{gap:2rem}
+      .plans{padding:1.5rem;border-radius:1.8rem}
+      .contact{display:block}
+      .contact .button{margin-top:1.2rem}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+    @media print{.hero{grid-template-columns:1fr}.poster,nav,.actions{display:none}section{padding-block:1rem}body{background:white}.wrap{width:100%}.cards,.features,.plans-grid{display:block}.card,.feature{margin-block:1rem}a{color:inherit}}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap">
+    <a class="brand" href="./"><img src="assets/app-icon.png" width="48" height="48" alt=""><span>Easy Sticky Tasks</span></a>
+    <nav aria-label="Main navigation"><a href="#features">Features</a><a href="#premium">Premium</a><a href="../">Privacy</a><a href="#support">Support</a></nav>
+  </header>
+  <main id="main" class="wrap">
+    <div class="hero">
+      <div>
+        <p class="eyebrow">Google Tasks, close at hand</p>
+        <h1>Keep what matters in sight.</h1>
+        <p class="lead">Bring your Google Tasks to your Android home screen as colorful sticky notes. A place for today's priorities, tomorrow's plans, and thoughts worth keeping.</p>
+        <div class="actions"><a class="button" href="#features">Explore the app</a><a class="button secondary" href="#google-access">How it connects</a></div>
+        <p class="note">For Android 8.0 and later. Connect your Google account to use your own tasks.</p>
+      </div>
+      <figure class="poster"><img src="assets/home-screen.png" width="1080" height="1920" fetchpriority="high" alt="Easy Sticky Tasks on an Android home screen, showing a blue sticky note: Watch the sunrise somewhere new."></figure>
+    </div>
+    <p class="motto">Your tasks. Your rules. Your style.</p>
+    <section aria-labelledby="everyday-title">
+      <h2 id="everyday-title">Make room for what matters.</h2>
+      <p class="intro">Small reminders can make a difference when they're right in front of you.</p>
+      <div class="cards">
+        <article class="card yellow"><span class="shape" aria-hidden="true">✓</span><h3>A little less to remember.</h3><p>Keep daily tasks and work priorities on your home screen. Browse your notes, complete a task, or open Google Tasks to create and edit.</p></article>
+        <article class="card mint"><span class="shape" aria-hidden="true">+</span><h3>A place for your plans.</h3><p>Focus on this week, this month, or the next small step. Keep your existing Google Tasks lists and choose what appears on your widget.</p></article>
+        <article class="card rose"><span class="shape" aria-hidden="true">“</span><h3>A thought worth keeping.</h3><p>Save a meaningful thought as a task without a date. Let it stay in sight, without turning it into another deadline.</p></article>
+      </div>
+    </section>
+    <section id="features" aria-labelledby="features-title">
+      <p class="eyebrow">Made for your day</p>
+      <h2 id="features-title">Your lists. A clearer view.</h2>
+      <div class="features">
+        <article class="feature"><h3>Choose your focus</h3><p>Filter for today, this week, this month or next week. Include overdue or undated tasks, then narrow the view to a Google Tasks list.</p></article>
+        <article class="feature"><h3>Find the right task</h3><p>Search your synced lists by title or description. Switch between active, completed and all tasks, or view the tasks in your current widget.</p></article>
+        <article class="feature"><h3>Make each note yours</h3><p>Choose from 10 colors for individual notes and add decorative patterns. Give everyday tasks a little personality.</p></article>
+        <article class="feature"><h3>Feel at home on Android</h3><p>A Material 3 Expressive interface with light and dark themes, system colors on supported devices, and 12 languages.</p></article>
+      </div>
+    </section>
+    <section id="premium" aria-labelledby="premium-title">
+      <div class="plans">
+        <p class="eyebrow">Start simple. Make it your own.</p>
+        <h2 id="premium-title">Easy Sticky Tasks Premium</h2>
+        <div class="plans-grid">
+          <div><h3>Included without a subscription</h3><ul><li>One home screen widget</li><li>Task filters and search</li><li>Manual synchronization</li><li>Individual note colors and decorative patterns</li></ul></div>
+          <div><h3>With Premium</h3><ul><li>Background synchronization</li><li>Multiple independent widgets, each with its own settings</li><li>Switch between saved configurations in a single widget</li><li>A default color for each widget's notes and background</li></ul></div>
+        </div>
+        <p class="fine">Premium is a paid Google Play subscription. Available plans and prices are shown in the app before purchase. Manage or cancel subscriptions in Google Play. Android may delay background synchronization to conserve battery.</p>
+      </div>
+    </section>
+    <section id="google-access" class="connection" aria-labelledby="google-title">
+      <div><p class="eyebrow">A clear connection</p><h2 id="google-title">Your Google Tasks.<br>Your permission.</h2></div>
+      <div class="copy">
+        <p>Sign in with Google and grant access to Google Tasks to connect your lists. The app uses your email, display name and profile picture, when available, to identify and show the connected account. We never receive your Google password.</p>
+        <p>With your permission, Easy Sticky Tasks reads your task lists and task details, including titles, descriptions, dates and completion status. Read and write access lets it display your tasks and synchronize edits and completed tasks back to Google.</p>
+        <p>Your task cache and widget settings stay on your device. Task synchronization communicates directly with Google; we do not operate a server that receives your task content. We do not sell your Google user data or use it for advertising.</p>
+        <p>Use the same Google account in Google Tasks and Easy Sticky Tasks. You can revoke access in the app or in your <a href="https://myaccount.google.com/connections">Google Account connections</a>. Revoking access does not erase the existing local cache; Android's Clear storage option removes local app data.</p>
+        <a class="privacy-link" href="https://ozamota.github.io/easy-sticky-tasks-privacy/">Read the full Privacy Policy</a>
+      </div>
+    </section>
+    <section id="support" class="contact" aria-labelledby="support-title">
+      <div><h2 id="support-title">A question or an idea?</h2><p>We'd love to hear how you use your sticky notes.</p></div>
+      <a class="button" href="mailto:fmactechinc@gmail.com">Contact support</a>
+    </section>
+  </main>
+  <footer class="wrap">
+    <p>Developed by fmactech · NIKOLAI ALEKSIUTENKO PR NOVI SAD</p>
+    <p>Support: <a href="mailto:fmactechinc@gmail.com">fmactechinc@gmail.com</a> · <a href="../">Privacy Policy</a></p>
+    <p>Easy Sticky Tasks is an independent app, not affiliated with or endorsed by Google. Google Tasks is a trademark of Google LLC.</p>
+  </footer>
+</body>
+</html>
